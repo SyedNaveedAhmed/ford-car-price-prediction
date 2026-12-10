@@ -142,7 +142,7 @@ loaded_model = joblib.load("ford_random_forest.pkl")
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/SyedNaveedAhmed/ford-car-price-prediction.git
 ```
 
 ### 2. Navigate to the project directory
